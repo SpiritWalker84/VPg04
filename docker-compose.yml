@@ -1,0 +1,11 @@
+# Запуск: docker compose up -d --build
+# Перед первым запуском: cp .env.example .env и задайте TELEGRAM_BOT_TOKEN, OPENAI_API_KEY, WEAVIATE_*
+
+services:
+  bot:
+    build: .
+    image: vpg04-bot:local
+    container_name: vpg04-telegram-bot
+    restart: unless-stopped
+    env_file:
+      - .env

@@ -1,0 +1,18 @@
+# Локально только (не публикуем на GitHub)
+PROJECT_SPEC.md
+docs/project-knowledge.md
+
+.env
+.venv/
+venv/
+data/*.db
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.idea/
+.vscode/
+*.egg-info/
+dist/
+build/

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vpg04"
+version = "0.1.0"
+description = "RAG с Weaviate, Telegram-бот (учебный проект VPg04)"
+readme = "README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+vpg04-telegram = "vpg04.telegram_bot:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

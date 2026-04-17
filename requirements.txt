@@ -1,0 +1,10 @@
+weaviate-client
+openai
+langchain-core
+langchain-openai
+langchain-text-splitters
+python-dotenv
+httpx
+beautifulsoup4
+lxml
+python-telegram-bot
